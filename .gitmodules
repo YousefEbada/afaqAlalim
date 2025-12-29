@@ -1,7 +1,0 @@
-[submodule "backend"]
-    path = backend
-    url = https://github.com/YourUsername/your-backend-repo.git
-
-[submodule "frontend"]
-    path = frontend
-    url = https://github.com/YourUsername/your-frontend-repo.git
